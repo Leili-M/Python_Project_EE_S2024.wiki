@@ -49,5 +49,5 @@ The regression models developed provide a good fit to the historical data, as ev
 ---
 
 
-project report is available at : [report](https://projectreport.my.canva.site/)
+project report is available at : [click to read the project report](https://projectreport.my.canva.site/)
 
